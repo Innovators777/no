@@ -1,0 +1,173 @@
+:root {
+    --wine: #4a0d24;
+    --rose: #c81d4f;
+    --blush: #ffd9e2;
+    --paper: #fff7f5
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0
+}
+
+body {
+    font-family: Tajawal, Tahoma, sans-serif;
+    background: var(--wine);
+    color: var(--paper);
+    text-align: center;
+    overflow-x: hidden
+}
+
+h1,
+h2 {
+    font-family: 'Aref Ruqaa', serif;
+    line-height: 1.6
+}
+
+[hidden] {
+    display: none !important
+}
+
+#gate {
+    min-height: 100vh;
+    min-height: 100svh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 22px;
+    padding: 20px
+}
+
+.heart {
+    position: relative;
+    width: min(92vw, 420px);
+    animation: beat 1.6s ease-in-out infinite
+}
+
+.heart svg {
+    width: 100%;
+    display: block
+}
+
+.heart div {
+    position: absolute;
+    inset: 18% 12% 30%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 8px
+}
+
+.heart h1 {
+    font-size: clamp(1.4rem, 6.5vw, 2rem)
+}
+
+.heart p {
+    direction: ltr;
+    font-size: 1.15rem
+}
+
+@keyframes beat {
+    50% {
+        transform: scale(1.04)
+    }
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    width: min(100%, 320px)
+}
+
+input,
+button {
+    font: inherit;
+    font-size: 1.1rem;
+    padding: 13px;
+    border-radius: 40px;
+    border: 2px solid var(--blush);
+    text-align: center
+}
+
+button {
+    background: var(--rose);
+    color: #fff;
+    font-weight: 700;
+    cursor: pointer
+}
+
+#err {
+    min-height: 1.5em;
+    color: var(--blush)
+}
+
+header video {
+    width: 100%;
+    height: 85vh;
+    height: 85svh;
+    object-fit: cover;
+    display: block;
+    background: #000
+}
+
+section {
+    padding: 56px 18px;
+    max-width: 1000px;
+    margin: auto
+}
+
+h2 {
+    font-size: clamp(1.7rem, 7vw, 2.6rem);
+    margin-bottom: 24px
+}
+
+#play {
+    width: min(100%, 260px)
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 26px
+}
+
+figure {
+    background: var(--paper);
+    padding: 10px 10px 18px;
+    border-radius: 6px;
+    transform: rotate(-2deg);
+    box-shadow: 0 10px 25px #0006
+}
+
+figure:nth-child(even) {
+    transform: rotate(2deg)
+}
+
+figure img {
+    width: 100%;
+    aspect-ratio: 4/5;
+    object-fit: cover;
+    display: block;
+    background: var(--blush)
+}
+
+#letter svg {
+    width: min(100%, 560px);
+    height: auto
+}
+
+#letter text {
+    font-family: 'Aref Ruqaa', serif;
+    fill: var(--wine);
+    text-anchor: middle;
+    direction: rtl
+}
+
+@media(prefers-reduced-motion:reduce) {
+    .heart {
+        animation: none
+    }
+}

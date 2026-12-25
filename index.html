@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>كل سنة واحنا سوا ❤</title>
+<link href="https://fonts.googleapis.com/css2?family=Aref+Ruqaa:wght@400;700&family=Tajawal:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<main id="gate">
+  <div class="heart">
+    <svg viewBox="0 0 100 90" aria-hidden="true"><path fill="#c81d4f" d="M50 88C20 66 2 49 2 27C2 12 13 2 27 2c10 0 19 6 23 15C54 8 63 2 73 2c14 0 25 10 25 25c0 22-18 39-48 61z"/></svg>
+    <div><h1>كل سنة واحنا سوا<br>يا حبيبي</h1><p>bahebek ranooon</p></div>
+  </div>
+  <form id="f">
+    <label for="y">اكتب بقالنا كام سنة مع بعض</label>
+    <input id="y" inputmode="numeric" autocomplete="off">
+    <button>افتحي المفاجأة</button>
+    <p id="err" role="alert"></p>
+  </form>
+</main>
+
+<main id="surprise" hidden>
+  <header><video id="v" src="img/e1d8f8f9dc044acd80de47d63de53fad.mp4" muted loop playsinline controls></video></header>
+
+  <section>
+    <h2> ولا عاش ولا كان الي يبكيك  حوكشتي</h2>
+    <button id="play">وقّفي الأغنية</button>
+  </section>
+
+  <section>
+    <h2>صورنا سوا</h2>
+    <div class="cards">
+      <figure><img src="img/photo_5870900172999562494_y.jpg" alt="صورتنا ١"></figure>
+      <figure><img src="img/5.jpg" alt="صورتنا ٤"></figure>
+      <figure><img src="img/photo_5870900172999562496_y.jpg" alt="صورتنا ٣"></figure>
+      <figure><img src="img/photo_5870900172999562495_y.jpg" alt="صورتنا ٢"></figure>
+      <figure><img src="img/photo_5870900172999562498_y.jpg" alt="صورتنا ٥"></figure>
+      <figure><img src="img/photo_5870900172999562499_y.jpg" alt="صورتنا ٦"></figure>
+    </div>
+  </section>
+
+  <section id="letter">
+    <svg viewBox="0 0 100 90" role="img" aria-label="جواب على شكل قلب">
+      <path fill="#ffd9e2" stroke="#c81d4f" stroke-width="1.5" d="M50 88C20 66 2 49 2 27C2 12 13 2 27 2c10 0 19 6 23 15C54 8 63 2 73 2c14 0 25 10 25 25c0 22-18 39-48 61z"/>
+      <text x="50" y="29" font-size="7">بحبك أوووي يا نونو و يارب نفضل لاخرلحظه سوا </text>
+      <text x="50" y="42" font-size="5.5">ويارب كل العمر مع بعض   </text>
+      <text x="50" y="52" font-size="5.5">وبنحب بعض</text>
+      <text x="50" y="62" font-size="5.5">بعشقك رنونني</text>
+      <text x="50" y="74" font-size="7">❤</text>
+    </svg>
+  </section>
+</main>
+
+<audio id="song" src="audio/song.mp3.m4a" preload="auto"></audio>
+
+<script src="js/main.js"></script>
+</body>
+</html>
